@@ -9,45 +9,32 @@
 </head>
 <body>
 <div layout:fragment="content">
-    <section class="bg-green py-16 md:py-20">
-        <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-[1.1fr_1fr]">
+    <section class="bg-green-50">
+        <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-2">
             <div>
-                <h1 class="mb-3 font-heading text-4xl font-bold leading-tight tracking-tight md:text-5xl">Built something? Get <mark class="mt-2 inline-block rounded-lg bg-white px-3 pb-1">honest reviews</mark>.</h1>
-                <p class="max-w-lg text-lg">Review Buddy is where makers share the software they built and the community rates it, says what works, and what to improve.</p>
-                <div class="mt-6 flex flex-wrap gap-3">
-                    <a sec:authorize="isAnonymous()" th:href="@{/registration}" class="inline-block rounded-full border-2 border-black bg-black px-5 py-2.5 font-semibold text-white hover:bg-neutral-700">Join the community</a>
-                    <a href="#how-it-works" class="inline-block rounded-full border-2 border-black bg-white px-5 py-2.5 font-semibold hover:bg-green-soft">How it works</a>
+                <p class="inline-block rounded-full bg-green-200 px-3 py-1 text-sm font-semibold">Made for makers</p>
+                <h1 class="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">Built something? Get honest reviews.</h1>
+                <p class="mt-4 text-lg text-neutral-700">Review Buddy is where makers share the software they built and the community rates it, says what works, and what to improve.</p>
+                <div class="mt-8 flex flex-wrap gap-3">
+                    <a sec:authorize="isAnonymous()" th:href="@{/registration}" class="btn">Join the community</a>
+                    <a href="#how-it-works" class="btn-light">How it works</a>
                 </div>
             </div>
-            <img class="aspect-[4/3] w-full rounded-3xl border-2 border-black object-cover"
-                 src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=1000&amp;q=70"
-                 alt="People working together at laptops" width="1000" height="750"/>
+            <img class="aspect-[4/3] w-full rounded-3xl object-cover"
+                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&amp;q=80&amp;fit=crop"
+                 alt="Makers working on laptops around a table" width="900" height="675"/>
         </div>
     </section>
-    <section id="how-it-works" class="py-14">
-        <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 md:grid-cols-2">
-            <div>
-                <h2 class="mb-6 font-heading text-2xl font-bold">How Review Buddy works</h2>
-                <ol class="grid gap-4">
-                    <li class="flex items-start gap-3.5">
-                        <span class="grid h-9 w-9 flex-none place-items-center rounded-full border-2 border-black bg-green font-extrabold">1</span>
-                        <div><h3 class="font-heading text-lg font-bold">Submit your product</h3><p class="text-grey">Share what you built with a link and a short description.</p></div>
-                    </li>
-                    <li class="flex items-start gap-3.5">
-                        <span class="grid h-9 w-9 flex-none place-items-center rounded-full border-2 border-black bg-green font-extrabold">2</span>
-                        <div><h3 class="font-heading text-lg font-bold">Get reviews</h3><p class="text-grey">People rate it from 0 to 5 and say what they liked and what to improve.</p></div>
-                    </li>
-                    <li class="flex items-start gap-3.5">
-                        <span class="grid h-9 w-9 flex-none place-items-center rounded-full border-2 border-black bg-green font-extrabold">3</span>
-                        <div><h3 class="font-heading text-lg font-bold">See the big picture</h3><p class="text-grey">Read the average rating and an AI summary, or dig into every review.</p></div>
-                    </li>
-                </ol>
-            </div>
-            <div class="rounded-3xl border-2 border-black bg-green-soft p-6 sm:p-8">
-                <span class="inline-block rounded-full bg-black px-3 py-1 text-xs font-semibold text-white">Made for makers</span>
-                <h2 class="mt-4 font-heading text-3xl font-bold">Better products start with honest feedback.</h2>
-                <p class="mt-3 text-grey">Share what works. Talk about what could be better. Help each other build something people love.</p>
-            </div>
+    <section id="how-it-works" class="mx-auto max-w-6xl px-4 py-14">
+        <h2 class="text-2xl font-bold">How Review Buddy works</h2>
+        <ol class="mt-6 grid gap-5 md:grid-cols-3">
+            <li class="card"><span class="text-sm font-bold text-green-700">01</span><h3 class="mt-2 font-semibold">Submit your product</h3><p class="mt-1 text-neutral-600">Share what you built with a link and a short description.</p></li>
+            <li class="card"><span class="text-sm font-bold text-green-700">02</span><h3 class="mt-2 font-semibold">Get reviews</h3><p class="mt-1 text-neutral-600">People rate it from 0 to 5 and say what they liked and what to improve.</p></li>
+            <li class="card"><span class="text-sm font-bold text-green-700">03</span><h3 class="mt-2 font-semibold">See the big picture</h3><p class="mt-1 text-neutral-600">Read the average rating and an AI summary, or dig into every review.</p></li>
+        </ol>
+        <div class="mt-10 rounded-2xl border border-green-300 bg-green-100 p-8">
+            <h2 class="text-2xl font-bold">Better products start with honest feedback.</h2>
+            <p class="mt-2 text-neutral-700">Share what works. Talk about what could be better. Help each other build something people love.</p>
         </div>
     </section>
 </div>
