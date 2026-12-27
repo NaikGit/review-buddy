@@ -1,0 +1,152 @@
+{
+  "skills": {
+    "api-design": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "49a2525c2517cf04d9f41b4b39a43cb0f9648b5b25cd641241fb871fb25ee83a",
+      "skillPath": "skills/api-design/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "application-security": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "749d9e686f6868c5d136c274f7a046af3cbccc3faf15e41ee4a1ad31b7c1d616",
+      "skillPath": "skills/application-security/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "apply-renovate-prs": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "ed8f3fc84e34c6ab7106ca3f022ab9535ffb678a307ad59601a6789c23854f0c",
+      "skillPath": "skills/apply-renovate-prs/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "architecture-guidelines": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "2d5b4191e2fac261b2a69eb7bca0ff8b7510ebdc988d7efb5e086b98890c23d0",
+      "skillPath": "skills/architecture-guidelines/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "authentication-authorization": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "4d2b9ac5a429f58d55f2f050c82f8bd8b43d0eadd7dd21791dc046c1562b9e29",
+      "skillPath": "skills/authentication-authorization/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "configuration-and-secrets": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "ecc1c58e98e171c6686aa597a826dc0dd7c2f4c2f0bf4ec6c2379c1104953641",
+      "skillPath": "skills/configuration-and-secrets/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "data-access-and-migrations": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "60a86b6bccd8bfd72e70693a06d1602749b506e262188ba6da86bed2df2c49dc",
+      "skillPath": "skills/data-access-and-migrations/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "database-design": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "6a9a84f524a8cff0e5538da049172ba1a76e0b4d5c99a5856fc5d6676516b3b0",
+      "skillPath": "skills/database-design/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "deployment-and-delivery": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "46aa398b5efa802913c54e6c93aa9a1524a43b7f0ef0c34e32ca3acf473247b5",
+      "skillPath": "skills/deployment-and-delivery/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "external-integrations-and-messaging": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "394d97eddbb933447219505b742ab34dae802fa7318e1a6fbba305cbbb3fbd04",
+      "skillPath": "skills/external-integrations-and-messaging/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "java-code-review": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "de2489b4ebf9f032d675438cdd7fa09e4115221cf5517700132767445c1251a2",
+      "skillPath": "skills/java-code-review/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "jspecify-skill": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "a59eda69aa97b6a698ecdca2dfd904622fc8e35b99040757b9da288bb9db63f4",
+      "skillPath": "skills/jspecify/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "observability": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "a20f649ef1a3d6ede60c07e26c44f49f60240d79f920634248ba166745c13b76",
+      "skillPath": "skills/observability/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "pair-programming": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "996cbcb6e04f5407796398de19fea5b6a5ca1b5c7ed1d4d0d129d8c0e0fe2ad5",
+      "skillPath": "skills/pair-programming/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "reliability-and-performance": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "c83eec5489e55fb097f43dcedbcae27bf6e92cdf3fe87cbcfae119517df51e3a",
+      "skillPath": "skills/reliability-and-performance/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "spec-impl": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "d2a6aaca32a52038d5a83c21a54567d3ddb3d460aa0bc83bc4250f5a0b855d43",
+      "skillPath": "skills/spec-impl/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "spec-writer": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "9751074a02eafa4109e32d26db8566e418b94418c8eee67cdf44a47600351ae1",
+      "skillPath": "skills/spec-writer/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "spring-boot-skill": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "9b0ec7853bd8cda888d5f6211ad3ccc03a21a2dcb01ce369bf3fdb1ca4b546a2",
+      "skillPath": "skills/spring-boot/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "spring-modulith-verifier": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "17f23a3d8fd0f4d9e7d3db5dfaab6fae723a05d0384e50bc2590b39a08842f8b",
+      "skillPath": "skills/spring-modulith-verifier/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "technical-decision-making": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "c71b1d0720cd68c085827b76ea0f2f98dd731d8eda3b65c9c3b5780a358503cc",
+      "skillPath": "skills/technical-decision-making/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    },
+    "testing-strategy": {
+      "commit": "e590576810bec72b20ed3d252eac43bfcd602551",
+      "computedHash": "e0507bfef2dd37fe4f00c1c047ab7e99e426d00f712a86bf6a3cecc7aeb83ff8",
+      "skillPath": "skills/testing-strategy/SKILL.md",
+      "source": "sivaprasadreddy/sivalabs-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
