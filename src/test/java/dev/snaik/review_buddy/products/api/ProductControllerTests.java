@@ -1,11 +1,11 @@
-package dev.snaik.review_buddy.products.web;
+package dev.snaik.review_buddy.products.api;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.tuple;
 
 import dev.snaik.review_buddy.TestcontainersConfiguration;
-import dev.snaik.review_buddy.products.domain.models.CategoryDto;
-import dev.snaik.review_buddy.products.domain.models.ProductSummaryDto;
+import dev.snaik.review_buddy.products.domain.CategoryDto;
+import dev.snaik.review_buddy.products.domain.ProductSummaryDto;
 import dev.snaik.review_buddy.shared.PagedResult;
 import java.util.List;
 import org.junit.jupiter.api.Test;

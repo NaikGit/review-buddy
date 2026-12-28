@@ -1,6 +1,6 @@
 package dev.snaik.review_buddy.users.config;
 
-import dev.snaik.review_buddy.users.domain.models.Role;
+import dev.snaik.review_buddy.users.domain.Role;
 import java.util.Collection;
 import java.util.Set;
 import org.jspecify.annotations.NonNull;

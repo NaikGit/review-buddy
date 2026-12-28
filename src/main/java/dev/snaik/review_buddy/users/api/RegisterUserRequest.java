@@ -1,4 +1,4 @@
-package dev.snaik.review_buddy.users.web;
+package dev.snaik.review_buddy.users.api;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

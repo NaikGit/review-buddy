@@ -1,14 +1,14 @@
-package dev.snaik.review_buddy.products.web;
+package dev.snaik.review_buddy.products.api;
 
-import dev.snaik.review_buddy.products.domain.models.ProductSearchCriteria;
-import dev.snaik.review_buddy.products.domain.models.ProductSort;
+import dev.snaik.review_buddy.products.domain.ProductSearchCriteria;
+import dev.snaik.review_buddy.products.domain.ProductSort;
 import org.springframework.web.util.UriComponentsBuilder;
 
 /**
  * Builds listing links that keep the current search, category and sort, leaving out empty or default values.
  * Relative to the context path; templates pass them through {@code @{...}}.
  */
-public record ProductListUrls(ProductSearchCriteria criteria) {
+record ProductListUrls(ProductSearchCriteria criteria) {
 
     /** The same listing on another page. */
     public String page(int pageNo) {

@@ -1,5 +1,8 @@
-package dev.snaik.review_buddy.users.domain.models;
+package dev.snaik.review_buddy.users.domain;
 
+import org.springframework.modulith.NamedInterface;
+
+@NamedInterface("users-public-api")
 public enum Role {
     ROLE_USER,
     ROLE_ADMIN;

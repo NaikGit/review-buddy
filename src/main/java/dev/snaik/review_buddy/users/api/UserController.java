@@ -1,8 +1,8 @@
-package dev.snaik.review_buddy.users.web;
+package dev.snaik.review_buddy.users.api;
 
+import dev.snaik.review_buddy.users.domain.CreateUserCmd;
+import dev.snaik.review_buddy.users.domain.Role;
 import dev.snaik.review_buddy.users.domain.UserService;
-import dev.snaik.review_buddy.users.domain.models.CreateUserCmd;
-import dev.snaik.review_buddy.users.domain.models.Role;
 import jakarta.validation.Valid;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

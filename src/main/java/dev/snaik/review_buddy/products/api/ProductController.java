@@ -1,9 +1,9 @@
-package dev.snaik.review_buddy.products.web;
+package dev.snaik.review_buddy.products.api;
 
+import dev.snaik.review_buddy.products.domain.ProductSearchCriteria;
 import dev.snaik.review_buddy.products.domain.ProductService;
-import dev.snaik.review_buddy.products.domain.models.ProductSearchCriteria;
-import dev.snaik.review_buddy.products.domain.models.ProductSort;
-import dev.snaik.review_buddy.products.domain.models.ProductSummaryDto;
+import dev.snaik.review_buddy.products.domain.ProductSort;
+import dev.snaik.review_buddy.products.domain.ProductSummaryDto;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;

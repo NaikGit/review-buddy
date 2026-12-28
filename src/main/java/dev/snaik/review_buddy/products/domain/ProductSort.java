@@ -1,8 +1,10 @@
-package dev.snaik.review_buddy.products.domain.models;
+package dev.snaik.review_buddy.products.domain;
 
 import java.util.Arrays;
+import org.springframework.modulith.NamedInterface;
 
 /** Sort orders offered on the product listing. {@code param} is the value used in the URL. */
+@NamedInterface("products-public-api")
 public enum ProductSort {
     NEWEST("newest", "Newest first"),
     OLDEST("oldest", "Oldest first"),

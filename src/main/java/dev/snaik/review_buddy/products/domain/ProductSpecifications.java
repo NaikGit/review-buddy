@@ -1,6 +1,5 @@
 package dev.snaik.review_buddy.products.domain;
 
-import dev.snaik.review_buddy.products.domain.models.ProductSearchCriteria;
 import jakarta.persistence.criteria.Predicate;
 import java.util.ArrayList;
 import java.util.Locale;

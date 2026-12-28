@@ -1,7 +1,6 @@
 package dev.snaik.review_buddy.users.domain;
 
 import dev.snaik.review_buddy.shared.BaseEntity;
-import dev.snaik.review_buddy.users.domain.models.Role;
 import jakarta.persistence.*;
 
 @Entity

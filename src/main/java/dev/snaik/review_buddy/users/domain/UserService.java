@@ -1,10 +1,5 @@
 package dev.snaik.review_buddy.users.domain;
 
-import dev.snaik.review_buddy.users.domain.exceptions.UserNotFoundException;
-import dev.snaik.review_buddy.users.domain.models.CreateUserCmd;
-import dev.snaik.review_buddy.users.domain.models.UpdateUserCmd;
-import dev.snaik.review_buddy.users.domain.models.UserCredentialsDto;
-import dev.snaik.review_buddy.users.domain.models.UserDto;
 import java.time.Instant;
 import java.util.Optional;
 import org.springframework.security.crypto.password.PasswordEncoder;

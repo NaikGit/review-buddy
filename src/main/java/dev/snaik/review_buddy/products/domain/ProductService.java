@@ -1,9 +1,5 @@
 package dev.snaik.review_buddy.products.domain;
 
-import dev.snaik.review_buddy.products.domain.models.CategoryDto;
-import dev.snaik.review_buddy.products.domain.models.ProductSearchCriteria;
-import dev.snaik.review_buddy.products.domain.models.ProductSort;
-import dev.snaik.review_buddy.products.domain.models.ProductSummaryDto;
 import dev.snaik.review_buddy.shared.PagedResult;
 import java.util.List;
 import org.springframework.data.domain.PageRequest;
@@ -13,7 +9,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 @Service
 public class ProductService {
-    public static final int PAGE_SIZE = 6;
+    private static final int PAGE_SIZE = 6;
 
     private final ProductRepository productRepository;
     private final CategoryRepository categoryRepository;

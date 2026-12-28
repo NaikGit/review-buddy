@@ -1,6 +1,6 @@
 package dev.snaik.review_buddy.users.config;
 
-import dev.snaik.review_buddy.users.domain.models.Role;
+import dev.snaik.review_buddy.users.domain.Role;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.access.hierarchicalroles.RoleHierarchy;
@@ -16,7 +16,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 class SecurityConfig {
 
     @Bean
-    public PasswordEncoder passwordEncoder() {
+    PasswordEncoder passwordEncoder() {
         return new BCryptPasswordEncoder();
     }
 
@@ -26,7 +26,7 @@ class SecurityConfig {
     }
 
     @Bean
-    public AuthenticationManager authenticationManager(UserDetailsService uds, PasswordEncoder pe) {
+    AuthenticationManager authenticationManager(UserDetailsService uds, PasswordEncoder pe) {
         var authProvider = new DaoAuthenticationProvider(uds);
         authProvider.setPasswordEncoder(pe);
 

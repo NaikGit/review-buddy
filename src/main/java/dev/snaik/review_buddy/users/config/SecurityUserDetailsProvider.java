@@ -1,7 +1,7 @@
 package dev.snaik.review_buddy.users.config;
 
+import dev.snaik.review_buddy.users.domain.UserCredentialsDto;
 import dev.snaik.review_buddy.users.domain.UserService;
-import dev.snaik.review_buddy.users.domain.models.UserCredentialsDto;
 import org.jspecify.annotations.NonNull;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
