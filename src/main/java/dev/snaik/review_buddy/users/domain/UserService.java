@@ -28,6 +28,9 @@ public class UserService {
 
     @Transactional
     public void createUser(CreateUserCmd cmd) {
+        if (userRepository.existsByEmailIgnoreCase(cmd.email())) {
+            throw new EmailAlreadyExistsException(cmd.email());
+        }
         var user = new UserEntity();
         user.setName(cmd.name());
         user.setEmail(cmd.email());

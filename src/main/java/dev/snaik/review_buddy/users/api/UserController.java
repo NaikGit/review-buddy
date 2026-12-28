@@ -1,6 +1,7 @@
 package dev.snaik.review_buddy.users.api;
 
 import dev.snaik.review_buddy.users.domain.CreateUserCmd;
+import dev.snaik.review_buddy.users.domain.EmailAlreadyExistsException;
 import dev.snaik.review_buddy.users.domain.Role;
 import dev.snaik.review_buddy.users.domain.UserService;
 import jakarta.validation.Valid;
@@ -44,8 +45,8 @@ class UserController {
             userService.createUser(cmd);
             redirectAttributes.addFlashAttribute("successMessage", "Registration successful! Please login.");
             return "redirect:/login";
-        } catch (RuntimeException e) {
-            redirectAttributes.addFlashAttribute("errorMessage", "Registration failed: " + e.getMessage());
+        } catch (EmailAlreadyExistsException e) {
+            redirectAttributes.addFlashAttribute("errorMessage", "An account with this email already exists.");
             return "redirect:/registration";
         }
     }
